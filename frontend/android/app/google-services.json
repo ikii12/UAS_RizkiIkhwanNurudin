@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640276474009",
+    "project_id": "uas-rizkiikhwannurudin",
+    "storage_bucket": "uas-rizkiikhwannurudin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640276474009:android:c5718fe00cb5dee0cdf008",
+        "android_client_info": {
+          "package_name": "com.example.ikhwan_service_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi8C-5gfqkM6696A0sAbzEkv4LM9kqivM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
